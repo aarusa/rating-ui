@@ -1,0 +1,1 @@
+A rating UI made using React + Vite
